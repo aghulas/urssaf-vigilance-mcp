@@ -9,3 +9,5 @@ build/
 *.xlsx
 !tests/fixtures/*
 local/
+# configuration locale avec identifiants API : ne jamais versionner
+mcp_config.json
